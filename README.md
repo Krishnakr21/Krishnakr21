@@ -1,5 +1,5 @@
 # Welcome 
-Hello 👋, <b>I'm Kishna Kumar.</b> I'm a 2nd year B.Tech Computer Science Engineering Student at Maharishi Markandeshwar University. I'm an MERN developer trying to convert imagination into technology. 
+Hello 👋, <b>I'm Kishna Kumar.</b> I'm a final year B.Tech Computer Science Engineering Student at Maharishi Markandeshwar University. I'm an MERN developer trying to convert imagination into technology. 
 
 <br>
 
