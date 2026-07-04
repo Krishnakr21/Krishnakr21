@@ -1,5 +1,5 @@
 # Welcome 
-Hello 👋, <b>I'm Kishna Kumar.</b> I'm a final year B.Tech Computer Science Engineering Student at Maharishi Markandeshwar University. I'm an MERN developer trying to convert imagination into technology. 
+Hello 👋, <b>I'm Kishna Kumar.</b> I am a Computer Science and Engineering student (B.Tech, Maharishi Markandeshwar Deemed University, 2022–2026, CGPA 8.0/10) based in Bangalore, currently working as a Software Engineer Intern at Deloitte on the Technology & Transformation "Propel" team since January 2026. I presents as a backend-leaning, systems-oriented full-stack engineer with a strong emphasis on scalability, real-time systems, and measurable performance impact.
 
 <br>
 
