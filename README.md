@@ -13,11 +13,7 @@ Hello 👋, <b>I'm Kishna Kumar.</b> I am a Computer Science and Engineering stu
 
 <br>
 
-### 👨‍💻 Time Spent This Year
-<!--START_SECTION:waka-->
 
-```txt
-Total Time: 666 hrs 11 mins
 
 JavaScript         111 hrs 48 mins ████▒░░░░░░░░░░░░░░░░░░░░   16.78 %
 Data Strucure      86 hrs 2 mins   ███▒░░░░░░░░░░░░░░░░░░░░░   12.92 %
