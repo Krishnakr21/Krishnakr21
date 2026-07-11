@@ -3,7 +3,7 @@
 👋 Hi 
   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Krishna Kumar
 
-🚀 Builder at Heart • Full-Stack Engineer • AI-Integrated Products
+## 🚀 Builder at Heart • Full-Stack Engineer • AI-Integrated Products
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineer+(Fresher);Full+Stack+Developer;Backend+%2F+System+Design+Enthusiast;AI%2FLLM-Integrated+Product+Builder;800%2B+LeetCode+Problems+Solved;Ex-Deloitte+SDE+Intern;Open+to+Opportunities" alt="Typing SVG" />
 <br />
@@ -14,7 +14,7 @@
 </p>
 </div>
 
-💡 About Me
+## 💡 About Me
 
 I'm a recent B.Tech Computer Science and Engineering graduate who loves building things end-to-end — from database schema to pixel-perfect UI. I completed a Software Engineer internship on Deloitte's Technology & Transformation (Propel) team, and I've spent my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
 
@@ -26,7 +26,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 
 
-🧭 Developer Info
+## 🧭 Developer Info
 
 
 🎓 B.Tech, Computer Science & Engineering — Maharishi Markandeshwar Deemed University
@@ -45,7 +45,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 💻 Languages
 
@@ -93,7 +93,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
   <img src="https://img.shields.io/badge/WebSockets-Real--Time-6366F1?style=for-the-badge"/>
 </p>
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
 
 Careerhub — Spring Boot microservices platform with LLM/OpenAI API integration, Redis caching, and Cashfree payments
@@ -103,7 +103,7 @@ TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
 
 
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Krishnakr21">
@@ -120,7 +120,7 @@ TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
   </a>
 </p>
 
-📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishnakr21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -131,7 +131,7 @@ TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakr21&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
-🚀 Contribution Activity
+## 🚀 Contribution Activity
 
 <div align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnakr21&bg_color=0f172a&color=38bdf8&line=8b5cf6&point=f8fafc&area=true&hide_border=true" />
