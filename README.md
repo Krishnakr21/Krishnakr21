@@ -1,6 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1026,25:111C44,50:1E3A8A,75:312E81,100:0F172A&text=Krishna&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Full%20Stack%20Developer%20•%20AI-Integrated%20Products%20•%20System%20Design&descAlignY=60&animation=fadeIn" />
-👋 Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Krishna
+👋 Hi 
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Krishna Kumar
 
 🚀 Builder at Heart • Full-Stack Engineer • AI-Integrated Products
 
