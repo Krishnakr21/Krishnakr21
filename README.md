@@ -30,11 +30,17 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 
 🎓 B.Tech, Computer Science & Engineering — Maharishi Markandeshwar Deemed University
+
 💼 Ex-Software Engineer Intern, Deloitte (Technology & Transformation — Propel team)
+
 🔭 Currently building a multi-tool transcription web app (FastAPI, Celery, Redis, PostgreSQL, faster-whisper, Next.js)
+
 🧠 Deeply interested in full-stack development, system design, and AI-integrated products
+
 📈 800+ LeetCode problems solved, long active streak
+
 🎯 Actively looking for fresher SDE roles — full-stack, backend, and frontend
+
 📫 Reach me at krishnakr820@gmail.com
 
 
