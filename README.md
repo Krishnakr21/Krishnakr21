@@ -1,68 +1,137 @@
-# Welcome 
-Hello 👋, <b>I'm Kishna Kumar.</b> I am a Computer Science and Engineering student (B.Tech, Maharishi Markandeshwar Deemed University, 2022–2026, CGPA 8.0/10) based in Bangalore, currently working as a Software Engineer Intern at Deloitte on the Technology & Transformation "Propel" team since January 2026. I presents as a backend-leaning, systems-oriented full-stack engineer with a strong emphasis on scalability, real-time systems, and measurable performance impact.
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1026,25:111C44,50:1E3A8A,75:312E81,100:0F172A&text=Krishna&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Full%20Stack%20Developer%20•%20AI-Integrated%20Products%20•%20System%20Design&descAlignY=60&animation=fadeIn" />
+👋 Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Krishna Kumar
 
-<br>
+🚀 Builder at Heart • Full-Stack Engineer • AI-Integrated Products
 
-### Talking about personal stuff
-<ul>
-<li>👨‍💻  I'm currently working on learning stuffs.</li>
-<li>👯 I’m looking to collaborate on <b>Open-Source</b> JavaScript (Backend) Projects and Java Projects.</li>
-<li>💬 Ask me about <b>MERN-Developement</b>.</li>
-<li>📄 Get my resume on <a href="linkedin.com/in/krishna-kumar-a0754b256/"><b>LinkedIn</b></a>.</li>
-</ul>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineer+(Fresher);Full+Stack+Developer;Backend+%2F+System+Design+Enthusiast;AI%2FLLM-Integrated+Product+Builder;800%2B+LeetCode+Problems+Solved;Ex-Deloitte+SDE+Intern;Open+to+Opportunities" alt="Typing SVG" />
+<br />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Krishnakr21&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/Krishnakr21?logo=github&style=for-the-badge&color=6366f1&labelColor=0f172a" alt="followers" />
+  <img src="https://img.shields.io/github/stars/Krishnakr21?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=8b5cf6&labelColor=0f172a" alt="stars" />
+</p>
+</div>
 
-<br>
+💡 About Me
 
+I'm a recent B.Tech Computer Science and Engineering graduate who loves building things end-to-end — from database schema to pixel-perfect UI. I completed a Software Engineer internship on Deloitte's Technology & Transformation (Propel) team, and I've spent my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
 
-
-JavaScript         111 hrs 48 mins ████▒░░░░░░░░░░░░░░░░░░░░   16.78 %
-Data Strucure      86 hrs 2 mins   ███▒░░░░░░░░░░░░░░░░░░░░░   12.92 %
-Java               67 hrs 57 mins  ██▓░░░░░░░░░░░░░░░░░░░░░░   10.20 %
-Database           14 hrs 11 mins  ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
-```
-
-<!--END_SECTION:waka-->
-
-<br>
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+I care about writing clean, scalable systems, and I enjoy the process of taking an idea — a microservice architecture, a real-time collaboration tool, a hiring platform — all the way from design to deployment.
 
 
-#### Frameworks & Libraries
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-
-#### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-
-#### Cloud
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-#### Version Control
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-<br>
+✨ Every project is a rehearsal for the engineer I'm becoming.
 
 
 
 
+🧭 Developer Info
 
 
-#### Contact Me
-<a href="mailto:romeokanhai@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
-<a href="linkedin.com/in/krishna-kumar-a0754b256/">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
+🎓 B.Tech, Computer Science & Engineering — Maharishi Markandeshwar Deemed University
+💼 Ex-Software Engineer Intern, Deloitte (Technology & Transformation — Propel team)
+🔭 Currently building a multi-tool transcription web app (FastAPI, Celery, Redis, PostgreSQL, faster-whisper, Next.js)
+🧠 Deeply interested in full-stack development, system design, and AI-integrated products
+📈 800+ LeetCode problems solved, long active streak
+🎯 Actively looking for fresher SDE roles — full-stack, backend, and frontend
+📫 Reach me at krishnakr820@gmail.com
+
+
+
+🛠️ Tech Stack
+
+💻 Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+🌐 Frontend
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React--Three--Fiber-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+</p>
+⚡ Backend
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microservices-gRPC%20%2F%20TCP-02569B?style=for-the-badge"/>
+</p>
+🗄️ Databases & Infra
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
+🤖 AI & Real-Time
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLM%20Integration-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSockets-Real--Time-6366F1?style=for-the-badge"/>
+</p>
+
+🚀 Featured Projects
+
+
+Careerhub — Spring Boot microservices platform with LLM/OpenAI API integration, Redis caching, and Cashfree payments
+Autospace — GraphQL/NestJS backend with Stripe payments, WebSockets, and a React-Three-Fiber 3D frontend on AWS
+Codeshare — Real-time collaborative code editor using Socket.io and Supabase Realtime
+TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
+
+
+
+🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Krishnakr21">
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+  </a>
+  <a href="https://www.linkedin.com/in/krishnakr8201">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+  </a>
+  <a href="https://leetcode.com/u/Krishna_kumar21/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="mailto:krishnakr8201@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishnakr21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Krishnakr21&theme=tokyonight&hide_border=true" />
+</div>
+<br />
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakr21&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+🚀 Contribution Activity
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnakr21&bg_color=0f172a&color=38bdf8&line=8b5cf6&point=f8fafc&area=true&hide_border=true" />
+</div>
+
+<div align="center">
+⭐ Shipping one project closer to the offer I'm chasing.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F172A,25:1E1B4B,50:1D4ED8,75:312E81,100:020617" />
+</div>
