@@ -124,7 +124,9 @@ TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishnakr21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Krishnakr21&theme=tokyonight&hide_border=true" />
+  
 </div>
 <br />
 <div align="center">
