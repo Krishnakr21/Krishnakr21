@@ -41,7 +41,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 🎯 Actively looking for fresher SDE roles — full-stack, backend, and frontend
 
-📫 Reach me at krishnakr820@gmail.com
+📫 Reach me at krishnakr8201@gmail.com
 
 
 
