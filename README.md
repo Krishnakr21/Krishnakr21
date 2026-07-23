@@ -16,7 +16,7 @@
 
 ## 💡 About Me
 
-I'm a recent B.Tech Computer Science and Engineering graduate who loves building things end-to-end — from database schema to pixel-perfect UI. I completed a Software Engineer internship on Deloitte's Technology & Transformation (Propel) team, and I've spent my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
+I'm a Software Developer who loves building things end-to-end — from database schema to pixel-perfect UI. I completed a Software Engineer internship on Deloitte's Technology & Transformation (Propel) team, and I've spent my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
 
 I care about writing clean, scalable systems, and I enjoy the process of taking an idea — a microservice architecture, a real-time collaboration tool, a hiring platform — all the way from design to deployment.
 
@@ -123,15 +123,12 @@ TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishnakr21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+ 
   
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Krishnakr21&theme=tokyonight&hide_border=true" />
   
 </div>
-<br />
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakr21&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+
 
 ## 🚀 Contribution Activity
 
