@@ -99,7 +99,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 Careerhub — Spring Boot microservices platform with LLM/OpenAI API integration, Redis caching, and Cashfree payments
 Autospace — GraphQL/NestJS backend with Stripe payments, WebSockets, and a React-Three-Fiber 3D frontend on AWS
 Codeshare — Real-time collaborative code editor using Socket.io and Supabase Realtime
-TalentSync AI — An AI-powered hiring platform → hire-ai-eosin.vercel.app
+
 
 
 
