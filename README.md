@@ -5,7 +5,7 @@
 
 ## 🚀 Builder at Heart • Full-Stack Engineer • AI-Integrated Products
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineer+(Fresher);Full+Stack+Developer;Backend+%2F+System+Design+Enthusiast;AI%2FLLM-Integrated+Product+Builder;800%2B+LeetCode+Problems+Solved;Working+Full-Time+at+Deloitte;Open+to+Opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineer+(Fresher);Full+Stack+Developer;Backend+%2F+System+Design+Enthusiast;AI%2FLLM-Integrated+Product+Builder;800%2B+LeetCode+Problems+Solved;Associate+Software+Engineer+at+Deloitte;Open+to+Opportunities" alt="Typing SVG" />
 <br />
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Krishnakr21&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="profile views" />
@@ -16,7 +16,7 @@
 
 ## 💡 About Me
 
-I'm a Software Developer who loves building things end-to-end — from database schema to pixel-perfect UI. I work full-time at Deloitte, where I started as an Associate Intern on the Technology & Transformation (Propel) team, and I spend my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
+I'm a Software Developer who loves building things end-to-end — from database schema to pixel-perfect UI. I'm an Associate Software Engineer at Deloitte, where I started as an Associate Intern on the Technology & Transformation (Propel) team, and I spend my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
 
 I care about writing clean, scalable systems, and I enjoy the process of taking an idea — a microservice architecture, a seat-booking engine, a transcription pipeline — all the way from design to deployment.
 
@@ -31,7 +31,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 🎓 B.Tech, Computer Science & Engineering — Maharishi Markandeshwar Deemed University
 
-💼 Full-time at Deloitte since Dec 2026, after an Associate Internship (Technology & Transformation — Propel team), Jan – Nov 2026
+💼 Associate Software Engineer at Deloitte since Dec 2026, after an Associate Internship (Technology & Transformation — Propel team), Jan – Nov 2026
 
 🔭 Currently building [PromptBoard](https://github.com/Krishnakr21/promptboard), a canvas for connecting Gemini prompts (Next.js, React, PostgreSQL)
 
