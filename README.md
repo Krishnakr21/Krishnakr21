@@ -18,7 +18,7 @@
 
 I'm a Software Developer who loves building things end-to-end — from database schema to pixel-perfect UI. I completed a Software Engineer internship on Deloitte's Technology & Transformation (Propel) team, and I've spent my personal time shipping full-stack and AI-integrated products rather than just following tutorials.
 
-I care about writing clean, scalable systems, and I enjoy the process of taking an idea — a microservice architecture, a real-time collaboration tool, a hiring platform — all the way from design to deployment.
+I care about writing clean, scalable systems, and I enjoy the process of taking an idea — a microservice architecture, a seat-booking engine, a transcription pipeline — all the way from design to deployment.
 
 
 ✨ Every project is a rehearsal for the engineer I'm becoming.
@@ -33,7 +33,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 💼 Ex-Software Engineer Intern, Deloitte (Technology & Transformation — Propel team)
 
-🔭 Currently building a multi-tool transcription web app (FastAPI, Celery, Redis, PostgreSQL, faster-whisper, Next.js)
+🔭 Currently building [Workflow](https://github.com/Krishnakr21/Workflow), a visual editor for chaining Gemini prompts (Next.js, PostgreSQL, Prisma)
 
 🧠 Deeply interested in full-stack development, system design, and AI-integrated products
 
@@ -51,9 +51,11 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 🌐 Frontend
@@ -61,6 +63,8 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 <p align="center">
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
   <img src="https://img.shields.io/badge/React--Three--Fiber-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
@@ -79,6 +83,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
@@ -95,13 +100,40 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 ## 🚀 Featured Projects
 
+### 🛍️ [Zippyra](https://github.com/Krishnakr21/Zippyra-A-Retail-Checkout)
+Scan-and-go checkout for retail stores. Shoppers scan items on their phone, pay, and show a QR code at the exit.
+- 24 Go services, Flutter apps for customers, staff and kiosks, and Next.js dashboards
+- 200+ test files, including replay and revocation checks for exit codes
 
-Careerhub — Spring Boot microservices platform with LLM/OpenAI API integration, Redis caching, and Cashfree payments
-Autospace — GraphQL/NestJS backend with Stripe payments, WebSockets, and a React-Three-Fiber 3D frontend on AWS
-Codeshare — Real-time collaborative code editor using Socket.io and Supabase Realtime
+`Go` `Flutter` `Next.js` `PostgreSQL` `Redis`
 
+### 🎬 [Cinexa](https://github.com/Krishnakr21/Cinexa)
+Cinema booking that never sells the same seat twice, even when many people click at once.
+- A Redis lock holds the seat, and a unique index in MongoDB is the final guard
+- Tested with 50 simultaneous attempts to book one seat
 
+`Go` `Vue 3` `MongoDB` `Redis` `WebSockets`
 
+### 🎙️ [Transcriber](https://github.com/Krishnakr21/Transcriber)
+Turns audio files and video links into text, then into summaries, action items, translations or posts.
+- A Redis queue and a separate worker keep long jobs away from the web server
+- Runs Whisper locally or uses a hosted service, chosen by a setting
+
+`Go` `Next.js` `PostgreSQL` `Redis` `Whisper`
+
+### 🎫 [SupportDesk](https://github.com/Krishnakr21/SupportDesk) · [Live demo](https://support-desk-orcin-five.vercel.app)
+Help desk with separate workspaces for customers, agents and admins.
+- Role-based access with Spring Security and JWT
+- Ticket comments, attachments and SLA tracking
+
+`Java` `Spring Boot` `Next.js` `PostgreSQL`
+
+### 🧩 [Workflow](https://github.com/Krishnakr21/Workflow)
+Visual editor for connecting text, images and Gemini prompts into a chain.
+- I added database saving, per-user access, real Gemini calls and 41 tests
+- Started from [workflow-builder](https://github.com/Rajkumar7633/workflow-builder) by Rajkumar7633
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Gemini`
 
 ## 🌐 Connect With Me
 
@@ -129,12 +161,6 @@ Codeshare — Real-time collaborative code editor using Socket.io and Supabase R
   
 </div>
 
-
-## 🚀 Contribution Activity
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnakr21&bg_color=0f172a&color=38bdf8&line=8b5cf6&point=f8fafc&area=true&hide_border=true" />
-</div>
 
 <div align="center">
 ⭐ Shipping one project closer to the offer I'm chasing.
