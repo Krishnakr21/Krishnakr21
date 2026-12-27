@@ -33,7 +33,7 @@ I care about writing clean, scalable systems, and I enjoy the process of taking 
 
 💼 Ex-Software Engineer Intern, Deloitte (Technology & Transformation — Propel team)
 
-🔭 Currently building [Workflow](https://github.com/Krishnakr21/Workflow), a visual editor for chaining Gemini prompts (Next.js, PostgreSQL, Prisma)
+🔭 Currently building [PromptBoard](https://github.com/Krishnakr21/promptboard), a canvas for connecting Gemini prompts (Next.js, React, PostgreSQL)
 
 🧠 Deeply interested in full-stack development, system design, and AI-integrated products
 
@@ -128,12 +128,12 @@ Help desk with separate workspaces for customers, agents and admins.
 
 `Java` `Spring Boot` `Next.js` `PostgreSQL`
 
-### 🧩 [Workflow](https://github.com/Krishnakr21/Workflow)
-Visual editor for connecting text, images and Gemini prompts into a chain.
-- I added database saving, per-user access, real Gemini calls and 41 tests
-- Started from [workflow-builder](https://github.com/Rajkumar7633/workflow-builder) by Rajkumar7633
+### 🧩 [PromptBoard](https://github.com/Krishnakr21/promptboard)
+A canvas for connecting text, pictures and video frames to Gemini prompts, where one answer can feed the next.
+- Separate branches run at the same time, and a failed step only stops the steps that need it
+- Checks every connection while you draw it, and stops an old tab from overwriting newer work
 
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Gemini`
+`Next.js` `React` `TypeScript` `PostgreSQL` `Gemini`
 
 ## 🌐 Connect With Me
 
